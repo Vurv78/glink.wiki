@@ -1,5 +1,3 @@
-Welcome to the glink wiki!
-
 # Functions
 None!
 
